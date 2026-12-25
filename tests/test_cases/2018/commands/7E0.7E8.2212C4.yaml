@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2212C4
+test_cases:
+- expected_values:
+    IMPALA_INJECTOR_DUTY_CYCLE_BANK_2: 0.825
+  response: 7E8056212C40037
+- expected_values:
+    IMPALA_INJECTOR_DUTY_CYCLE_BANK_2: 1.17
+  response: 7E8056212C4004E

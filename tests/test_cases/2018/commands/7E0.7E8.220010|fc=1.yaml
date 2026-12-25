@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220010|fc=1
+test_cases:
+- expected_values:
+    IMPALA_MAF: 2.81
+  response: '7E8056200100119'
+- expected_values:
+    IMPALA_MAF: 4.5
+  response: 7E80562001001C2
+- expected_values:
+    IMPALA_MAF: 6.96
+  response: 7E80562001002B8

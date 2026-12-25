@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220042
+test_cases:
+- expected_values:
+    IMPALA_M_CTRL_MODULE_V: 14.355
+  response: '7E8056200423813'
+- expected_values:
+    IMPALA_M_CTRL_MODULE_V: 15.099
+  response: 7E8056200423AFB
+- expected_values:
+    IMPALA_M_CTRL_MODULE_V: 15.124
+  response: 7E8056200423B14

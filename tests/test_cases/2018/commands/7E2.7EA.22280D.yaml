@@ -1,0 +1,8 @@
+command_id: 7E2.7EA.22280D
+test_cases:
+- expected_values:
+    IMPALA_ATF_T_VAR_6: 12
+  response: 7EA0462280D34
+- expected_values:
+    IMPALA_ATF_T_VAR_6: 26
+  response: 7EA0462280D42

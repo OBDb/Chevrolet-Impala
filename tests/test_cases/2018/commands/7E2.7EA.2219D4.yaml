@@ -1,0 +1,14 @@
+command_id: 7E2.7EA.2219D4
+test_cases:
+- expected_values:
+    IMPALA_CLU_SLIP_C3_RING: 997.5
+  response: 7EA056219D40F96
+- expected_values:
+    IMPALA_CLU_SLIP_C3_RING: 1021.25
+  response: 7EA056219D40FF5
+- expected_values:
+    IMPALA_CLU_SLIP_C3_RING: 1090.5
+  response: 7EA056219D4110A
+- expected_values:
+    IMPALA_CLU_SLIP_C3_RING: 2024.5
+  response: 7EA056219D41FA2

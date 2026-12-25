@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     FLI: 42.35294
   response: 7E803412F6C
+- expected_values:
+    FLI: 72.54902
+  response: 7E803412FB9
