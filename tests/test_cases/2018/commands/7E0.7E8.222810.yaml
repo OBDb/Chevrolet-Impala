@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     IMPALA_THROTTLE_POS_CALC: 0
   response: '7E80462281000'
+- expected_values:
+    IMPALA_THROTTLE_POS_CALC: 41.96078
+  response: 7E8046228106B

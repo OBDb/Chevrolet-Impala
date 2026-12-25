@@ -1,11 +1,11 @@
 command_id: 7E2.7EA.221991|fc=1
 test_cases:
 - expected_values:
-    IMPALA_TC_SLIP_VSS: 82
-  response: 7EA056219910290
+    IMPALA_TC_SLIP_VSS: 0
+  response: 7EA056219910000
 - expected_values:
-    IMPALA_TC_SLIP_VSS: 126
-  response: 7EA0562199103F0
+    IMPALA_TC_SLIP_VSS: 30.625
+  response: 7EA0562199100F5
 - expected_values:
-    IMPALA_TC_SLIP_VSS: 129.75
-  response: 7EA05621991040E
+    IMPALA_TC_SLIP_VSS: -2.75
+  response: 7EA05621991FFEA

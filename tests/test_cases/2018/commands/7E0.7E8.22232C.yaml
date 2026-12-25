@@ -7,8 +7,20 @@ test_cases:
     IMPALA_AIR_TEMP_AMBIENT_2: -38
   response: 7E80462232C02
 - expected_values:
+    IMPALA_AIR_TEMP_AMBIENT_2: -10
+  response: 7E80462232C1E
+- expected_values:
+    IMPALA_AIR_TEMP_AMBIENT_2: -8
+  response: 7E80462232C20
+- expected_values:
     IMPALA_AIR_TEMP_AMBIENT_2: -4
   response: 7E80462232C24
+- expected_values:
+    IMPALA_AIR_TEMP_AMBIENT_2: 56
+  response: 7E80462232C60
+- expected_values:
+    IMPALA_AIR_TEMP_AMBIENT_2: 88
+  response: 7E80462232C80
 - expected_values:
     IMPALA_AIR_TEMP_AMBIENT_2: 152
   response: 7E80462232CC0

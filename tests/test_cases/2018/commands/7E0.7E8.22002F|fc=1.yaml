@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22002F|fc=1
 test_cases:
 - expected_values:
-    IMPALA_FLI: 72.54902
-  response: 7E80462002FB9
+    IMPALA_FLI: 61.17647
+  response: 7E80462002F9C
 - expected_values:
-    IMPALA_FLI: 72.94118
-  response: 7E80462002FBA
+    IMPALA_FLI: 82.35294
+  response: 7E80462002FD2

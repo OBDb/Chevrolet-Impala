@@ -12,3 +12,9 @@ test_cases:
 - expected_values:
     IMPALA_AC_HIGH_SIDE_P: 38.38
   response: '7E80462156413'
+- expected_values:
+    IMPALA_AC_HIGH_SIDE_P: 46.46
+  response: '7E80462156417'
+- expected_values:
+    IMPALA_AC_HIGH_SIDE_P: 129.28
+  response: '7E80462156440'

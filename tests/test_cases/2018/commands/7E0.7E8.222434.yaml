@@ -1,11 +1,14 @@
 command_id: 7E0.7E8.222434
 test_cases:
 - expected_values:
-    IMPALA_AXLE_TQ_DRIVER_REQ: 93
-  response: '7E8056224345863'
+    IMPALA_AXLE_TQ_DRIVER_REQ: -79
+  response: 7E80562243457B7
 - expected_values:
-    IMPALA_AXLE_TQ_DRIVER_REQ: 223
-  response: 7E80562243458E5
+    IMPALA_AXLE_TQ_DRIVER_REQ: -11
+  response: 7E80562243457FB
 - expected_values:
-    IMPALA_AXLE_TQ_DRIVER_REQ: 284
-  response: '7E8056224345922'
+    IMPALA_AXLE_TQ_DRIVER_REQ: -2
+  response: '7E8056224345804'
+- expected_values:
+    IMPALA_AXLE_TQ_DRIVER_REQ: 1794
+  response: 7E8056224345F08

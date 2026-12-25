@@ -4,5 +4,5 @@ test_cases:
     IMPALA_EGR_V: 0
   response: 7E80462114B00
 - expected_values:
-    IMPALA_EGR_V: 3.64706
-  response: 7E80462114BBA
+    IMPALA_EGR_V: 3.82353
+  response: 7E80462114BC3
