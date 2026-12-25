@@ -4,5 +4,5 @@ test_cases:
     IMPALA_ATF_T_VAR_6: 12
   response: 7EA0462280D34
 - expected_values:
-    IMPALA_ATF_T_VAR_6: 26
-  response: 7EA0462280D42
+    IMPALA_ATF_T_VAR_6: 48
+  response: 7EA0462280D58

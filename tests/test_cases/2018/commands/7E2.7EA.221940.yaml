@@ -4,5 +4,5 @@ test_cases:
     IMPALA_ATF_T: 13
   response: 7EA0462194035
 - expected_values:
-    IMPALA_ATF_T: 25
-  response: 7EA0462194041
+    IMPALA_ATF_T: 47
+  response: 7EA0462194057

@@ -4,5 +4,5 @@ test_cases:
     IMPALA_ATF_T_VAR_1: 12
   response: '7E80462194034'
 - expected_values:
-    IMPALA_ATF_T_VAR_1: 25
-  response: '7E80462194041'
+    IMPALA_ATF_T_VAR_1: 47
+  response: '7E80462194057'

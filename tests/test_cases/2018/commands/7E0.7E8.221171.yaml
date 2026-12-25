@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     IMPALA_EGR_DUTY: 42.35294
   response: 7E8046211716C
+- expected_values:
+    IMPALA_EGR_DUTY: 50.19608
+  response: '7E80462117180'
