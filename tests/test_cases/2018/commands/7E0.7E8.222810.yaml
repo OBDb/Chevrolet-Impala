@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222810
+test_cases:
+- expected_values:
+    IMPALA_THROTTLE_POS_CALC: 0
+  response: '7E80462281000'

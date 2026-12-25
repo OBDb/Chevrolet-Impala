@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221564
+test_cases:
+- expected_values:
+    IMPALA_AC_HIGH_SIDE_P: 32.32
+  response: '7E80462156410'
+- expected_values:
+    IMPALA_AC_HIGH_SIDE_P: 34.34
+  response: '7E80462156411'
+- expected_values:
+    IMPALA_AC_HIGH_SIDE_P: 36.36
+  response: '7E80462156412'
+- expected_values:
+    IMPALA_AC_HIGH_SIDE_P: 38.38
+  response: '7E80462156413'

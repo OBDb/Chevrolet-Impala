@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221171
+test_cases:
+- expected_values:
+    IMPALA_EGR_DUTY: 0
+  response: '7E80462117100'
+- expected_values:
+    IMPALA_EGR_DUTY: 12.54902
+  response: '7E80462117120'
+- expected_values:
+    IMPALA_EGR_DUTY: 42.35294
+  response: 7E8046211716C

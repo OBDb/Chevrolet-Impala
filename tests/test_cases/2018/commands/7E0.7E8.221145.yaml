@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221145
+test_cases:
+- expected_values:
+    IMPALA_HEATED_OXYGEN_SENS: 9
+  response: '7E80462114509'
+- expected_values:
+    IMPALA_HEATED_OXYGEN_SENS: 186
+  response: 7E804621145BA

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221144
+test_cases:
+- expected_values:
+    IMPALA_CABIN_AC_HIGH_SIDE_V: 0.58
+  response: 7E8046211441D
+- expected_values:
+    IMPALA_CABIN_AC_HIGH_SIDE_V: 0.6
+  response: 7E8046211441E
+- expected_values:
+    IMPALA_CABIN_AC_HIGH_SIDE_V: 0.62
+  response: 7E8046211441F
+- expected_values:
+    IMPALA_CABIN_AC_HIGH_SIDE_V: 0.64
+  response: '7E80462114420'
