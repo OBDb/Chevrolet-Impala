@@ -4,5 +4,5 @@ test_cases:
     IMPALA_FLI: 2.7451
   response: 7E80462002F07
 - expected_values:
-    IMPALA_FLI: 82.35294
-  response: 7E80462002FD2
+    IMPALA_FLI: 99.60784
+  response: 7E80462002FFE
